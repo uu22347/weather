@@ -1,0 +1,85 @@
+body {background-color: #f5f5f5;}
+#wrap {
+    background-image:url(../images/bg.jpg);
+    width: 440px; height: 956px;
+    background-size: cover;
+    text-align: center;
+    padding:100px 0 0;
+    margin: 0 auto;
+}
+#wrap #main_top {}
+#wrap #main_top p {
+    font-size: 14px;
+    color: #f5f5f5;
+    margin: 5px;
+    font-weight: 500;
+}
+#wrap #main_top h1 {
+    font-size: 32px;
+    font-weight: 400;
+    color: #f5f5f5;
+    margin: 10px;
+}
+#wrap #main_top h2 {
+    font-size: 52px;
+    color: #f5f5f5;
+    font-weight: 600;
+    margin: 10px;
+}
+#wrap #main_top p:nth-child(4) {
+    font-size: 24px;
+    color: #f5f5f5;
+    padding: 5px;
+}
+#wrap #main_top #temperature_top_low {}
+#wrap #main_top #temperature_top_low p {
+    font-size:16px;
+    color: #f5f5f5;
+    display: inline-block;
+}
+#wrap #main_top #temperature_top_low p em {
+    color: #f5f5f5;
+}
+#wrap #main_top #temperature_top_low p:nth-child(1) em {} /* 최고 */
+#wrap #main_top #temperature_top_low p:nth-child(2) em {} /* 최저 */
+#wrap #notice {}
+#wrap #notice h2 {
+    color: #f5f5f5;
+    margin: 5px;
+}
+#wrap #notice p {
+    color: #f5f5f5;
+}
+#wrap #notice p strong {
+    color: #f5f5f5;
+}
+#wrap #btm_time {
+    color: #f5f5f5;
+}
+#wrap #btm_time > p {
+    font-size: 14px;
+    color: #f5f5f5;
+    margin: 15px;
+    padding-top: 420px;
+}
+#wrap #btm_time #weather_time {
+    background-color: #5AA5DB; display: block;
+}
+#wrap #btm_time #weather_time ol {
+    padding:20px 15px;
+}
+#wrap #btm_time #weather_time ol .data {
+    display: inline-block;
+    margin-right: 26px;
+}
+#wrap #btm_time #weather_time ol .data:last-child {margin: 0;}
+#wrap #btm_time #weather_time ol .data h3 {
+    font-size: 14px;
+    color: #f5f5f5;
+}
+#wrap #btm_time #weather_time ol .data p {
+    font-size: 16px;
+    color: #f5f5f5;
+}
+#wrap #btm_time #weather_time ol .data p img {}
+#wrap #btm_time #weather_time ol .data p:nth-child(3) {}
